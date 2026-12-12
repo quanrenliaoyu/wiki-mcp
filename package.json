@@ -1,0 +1,21 @@
+{
+  "name": "wiki-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server (stdio) for 全人疗愈百科 wiki.chaogeren.com - read-only, uses the public API",
+  "bin": {
+    "wiki-mcp": "./server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quanrenliaoyu/wiki-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
